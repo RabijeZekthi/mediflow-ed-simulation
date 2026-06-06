@@ -1,0 +1,6 @@
+mesa==2.3.4
+streamlit==1.38.0
+plotly==5.24.1
+pandas==2.2.3
+numpy==1.26.4
+python-pptx==1.0.2
